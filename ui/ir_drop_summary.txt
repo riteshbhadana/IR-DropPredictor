@@ -1,0 +1,6 @@
+
+### 🔎 IR-DROP SUMMARY  
+- **Max IR-Drop:** 0.7317  
+- **Avg IR-Drop:** 0.1586  
+- **Hotspots (>0.7):** 3  
+- **Risk Level:** **HIGH RISK**
